@@ -1,0 +1,8 @@
+/build/
+/donut
+/docode
+*.dobc
+*.o
+.DS_Store
+xcuserdata/
+DerivedData/
