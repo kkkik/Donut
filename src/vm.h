@@ -65,5 +65,9 @@ void push(DoVM *, V *);
 V *invoke(DoVM *, V *, V *, int, V **);
 V *native(DoVM *, V *, const char *, int, V **);
 void write_text(DoVM *, const char *);
+V *json(DoVM *, V *, bool);
+V *http_native(DoVM *, V *, const char *, int, V **);
+const char *as_text(DoVM *, V *);
+int64_t as_int(DoVM *, V *);
 void release_io(DoVM *);
 #endif

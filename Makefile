@@ -25,5 +25,7 @@ test: all build/frontend build/compiler
 	build/frontend <examples/hello.do
 	build/compiler <examples/hello.do
 	sh tests/vm.sh
+	sh tests/stdlib.sh
+	sh tests/http.sh
 clean:
 	rm -rf build donut docode
