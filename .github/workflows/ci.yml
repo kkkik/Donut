@@ -5,18 +5,19 @@ permissions:
 jobs:
   native:
     strategy:
+      fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - run: make test CFLAGS="-O2 -g -Werror"
       - if: runner.os == 'Linux'
         run: make clean test CFLAGS="-O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer -no-pie"
   ios:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - run: sh tests/project.sh
       - run: |
           xcodebuild -project ios/DoCode.xcodeproj -scheme DoCode \

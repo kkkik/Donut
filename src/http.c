@@ -143,7 +143,8 @@ static V *serve(DoVM *v, V *x, int64_t count) {
   setsockopt(fd, SOL_SOCKET, SO_REUSEADDR, &one, sizeof one);
   struct sockaddr_in addr = {0};
   addr.sin_family = AF_INET;
-  addr.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
+  if (inet_pton(AF_INET, "127.0.0.1", &addr.sin_addr) != 1)
+    error_at(v, "invalid loopback address");
   addr.sin_port = htons(x->num);
   if (fd < 0 || bind(fd, (struct sockaddr *)&addr, sizeof addr) ||
       listen(fd, 8))
