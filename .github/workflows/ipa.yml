@@ -3,14 +3,29 @@ on:
   push:
     tags:
       - 'ios-v*-unsigned'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing unsigned iOS release tag
+        type: string
+        required: true
+      runner:
+        description: macOS build host
+        type: choice
+        options: [macos-latest, macos-15-intel]
 permissions:
   contents: write
 jobs:
   package:
-    runs-on: macos-latest
+    runs-on: ${{ inputs.runner || 'macos-latest' }}
+    env:
+      RELEASE_TAG: ${{ inputs.tag || github.ref_name }}
     steps:
+      - name: Validate tag
+        run: '[[ "$RELEASE_TAG" =~ ^ios-v[0-9]+[.][0-9]+[.][0-9]+-unsigned$ ]]'
       - uses: actions/checkout@v6
         with:
+          ref: refs/tags/${{ env.RELEASE_TAG }}
           persist-credentials: false
       - run: sh tests/project.sh
       - run: bash ios/package-ipa.sh
@@ -23,7 +38,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease \
-            --title "DoCode for iOS · $GITHUB_REF_NAME" \
+          if gh release view "$RELEASE_TAG" > /dev/null 2>&1; then
+            echo "Keeping existing release"
+            exit 0
+          fi
+          gh release create "$RELEASE_TAG" --verify-tag --prerelease \
+            --title "DoCode for iOS · $RELEASE_TAG" \
             --notes "نسخة تجريبية غير موقّعة لأجهزة iPhone وiPad بمعمارية arm64 ونظام iOS 16 فأحدث. يلزم توقيع Apple صالح وملف provisioning مناسب قبل التثبيت. Unsigned device build. Requires signing before installation." \
             build/DoCode.ipa build/DoCode.ipa.sha256
