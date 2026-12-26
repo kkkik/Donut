@@ -41,7 +41,12 @@ static void reset(DoVM *v) {
 }
 int do_execute(DoVM *v, const void *data, size_t size) {
   reset(v);
+  Block *mark = v->ctx.blocks;
+  size_t bytes_before = v->ctx.bytes;
+  volatile bool retained = false;
   if (setjmp(v->ctx.abort)) {
+    if (!retained)
+      restore_arena(&v->ctx, mark, bytes_before);
     release_io(v);
     return v->exited ? v->status : 1;
   }
@@ -49,7 +54,13 @@ int do_execute(DoVM *v, const void *data, size_t size) {
     error_at(v, "missing bytecode");
   Bytes bytes = {(unsigned char *)data, size};
   Code *c = decode(&v->ctx, bytes);
+  // Functions keep references into decoded code across REPL submissions.
+  for (int i = 0; i < c->count; ++i)
+    if (c->ins[i].op == O_DEF || c->ins[i].op == O_FIELD)
+      retained = true;
   run_code(v, c);
+  if (!retained)
+    restore_arena(&v->ctx, mark, bytes_before);
   return 0;
 }
 static int process(DoVM *v, const char *source, const char *path) {

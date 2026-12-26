@@ -1,0 +1,24 @@
+name: Donut
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  native:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: make test CFLAGS="-O2 -g -Werror"
+      - if: runner.os == 'Linux'
+        run: make clean test CFLAGS="-O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer -no-pie"
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh tests/project.sh
+      - run: |
+          xcodebuild -project ios/DoCode.xcodeproj -scheme DoCode \
+            -configuration Debug -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build

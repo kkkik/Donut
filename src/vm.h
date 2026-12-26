@@ -28,6 +28,7 @@ struct Value {
   char *str;
   Slot *slots;
   int len, cap;
+  size_t string_bytes;
   Code *code;
   int pc;
 };

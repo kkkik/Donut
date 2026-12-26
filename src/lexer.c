@@ -14,14 +14,15 @@ void *alloc_mem(Context *c, size_t n) {
   c->blocks = b;
   return b + 1;
 }
-void clear(Context *c) {
-  while (c->blocks) {
+void restore_arena(Context *c, Block *mark, size_t bytes) {
+  while (c->blocks != mark) {
     Block *b = c->blocks;
     c->blocks = b->next;
     free(b);
   }
-  c->bytes = 0;
+  c->bytes = bytes;
 }
+void clear(Context *c) { restore_arena(c, NULL, 0); }
 char *copy_n(Context *c, const char *s, size_t n) {
   return memcpy(alloc_mem(c, n + 1), s, n);
 }

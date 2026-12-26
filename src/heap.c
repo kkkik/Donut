@@ -42,6 +42,7 @@ V *string_n(DoVM *v, const char *s, size_t n) {
   if (s)
     memcpy(x->str, s, n);
   x->len = (int)n;
+  x->string_bytes = n + 1;
   return x;
 }
 V *string(DoVM *v, const char *s) { return string_n(v, s, strlen(s)); }
@@ -110,7 +111,7 @@ void collect(DoVM *v) {
       link = &x->next;
     } else {
       *link = x->next;
-      v->used -= sizeof(V) + x->cap * sizeof(Slot) + (x->str ? x->len + 1 : 0);
+      v->used -= sizeof(V) + x->cap * sizeof(Slot) + x->string_bytes;
       free(x->slots);
       free(x->str);
       free(x);

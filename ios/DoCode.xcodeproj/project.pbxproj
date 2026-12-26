@@ -1,35 +1,35 @@
 // !$*UTF8*$!
 { archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
 DDDDDDDDDDDDDDDDDDDDDD64 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DoCodeApp.swift"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDC8 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD64; };
+1DDDDDDDDDDDDDDDDDDDDDC8 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD64; };
 DDDDDDDDDDDDDDDDDDDDDD65 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Editor.swift"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDC9 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD65; };
+1DDDDDDDDDDDDDDDDDDDDDC9 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD65; };
 DDDDDDDDDDDDDDDDDDDDDD66 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Runner.swift"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDCA = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD66; };
+1DDDDDDDDDDDDDDDDDDDDDCA = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD66; };
 DDDDDDDDDDDDDDDDDDDDDD67 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/api.c"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDCB = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD67; };
+1DDDDDDDDDDDDDDDDDDDDDCB = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD67; };
 DDDDDDDDDDDDDDDDDDDDDD68 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/bytecode.c"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDCC = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD68; };
+1DDDDDDDDDDDDDDDDDDDDDCC = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD68; };
 DDDDDDDDDDDDDDDDDDDDDD69 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/compiler.c"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDCD = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD69; };
+1DDDDDDDDDDDDDDDDDDDDDCD = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD69; };
 DDDDDDDDDDDDDDDDDDDDDD6A = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/heap.c"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDCE = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6A; };
+1DDDDDDDDDDDDDDDDDDDDDCE = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6A; };
 DDDDDDDDDDDDDDDDDDDDDD6B = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/http.c"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDCF = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6B; };
+1DDDDDDDDDDDDDDDDDDDDDCF = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6B; };
 DDDDDDDDDDDDDDDDDDDDDD6C = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/json.c"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDD0 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6C; };
+1DDDDDDDDDDDDDDDDDDDDDD0 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6C; };
 DDDDDDDDDDDDDDDDDDDDDD6D = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/lexer.c"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDD1 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6D; };
+1DDDDDDDDDDDDDDDDDDDDDD1 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6D; };
 DDDDDDDDDDDDDDDDDDDDDD6E = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/parser.c"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDD2 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6E; };
+1DDDDDDDDDDDDDDDDDDDDDD2 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6E; };
 DDDDDDDDDDDDDDDDDDDDDD6F = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/stdlib.c"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDD3 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6F; };
+1DDDDDDDDDDDDDDDDDDDDDD3 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6F; };
 DDDDDDDDDDDDDDDDDDDDDD70 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/vm.c"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDD4 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD70; };
+1DDDDDDDDDDDDDDDDDDDDDD4 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD70; };
 DDDDDDDDDDDDDDDDDDDDDD71 = {isa = PBXFileReference; lastKnownFileType = text; path = "../examples/hello.do"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDD5 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD71; };
+1DDDDDDDDDDDDDDDDDDDDDD5 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD71; };
 DDDDDDDDDDDDDDDDDDDDDD72 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
-DDDDDDDDDDDDDDDDDDDDDDD6 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD72; };
+1DDDDDDDDDDDDDDDDDDDDDD6 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD72; };
 DDDDDDDDDDDDDDDDDDDDDD73 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
 
 DDDDDDDDDDDDDDDDDDDDDD74 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "DoCode-Bridging-Header.h"; sourceTree = "<group>"; };
@@ -41,8 +41,8 @@ DDDDDDDDDDDDDDDDDDDDDDD2 = {isa = PBXNativeTarget; buildConfigurationList = DDDD
 DDDDDDDDDDDDDDDDDDDDDDD3 = {isa = PBXGroup; children = (DDDDDDDDDDDDDDDDDDDDDD64,DDDDDDDDDDDDDDDDDDDDDD65,DDDDDDDDDDDDDDDDDDDDDD66,DDDDDDDDDDDDDDDDDDDDDD67,DDDDDDDDDDDDDDDDDDDDDD68,DDDDDDDDDDDDDDDDDDDDDD69,DDDDDDDDDDDDDDDDDDDDDD6A,DDDDDDDDDDDDDDDDDDDDDD6B,DDDDDDDDDDDDDDDDDDDDDD6C,DDDDDDDDDDDDDDDDDDDDDD6D,DDDDDDDDDDDDDDDDDDDDDD6E,DDDDDDDDDDDDDDDDDDDDDD6F,DDDDDDDDDDDDDDDDDDDDDD70,DDDDDDDDDDDDDDDDDDDDDD71,DDDDDDDDDDDDDDDDDDDDDD72,DDDDDDDDDDDDDDDDDDDDDD73,DDDDDDDDDDDDDDDDDDDDDD74,DDDDDDDDDDDDDDDDDDDDDD75,DDDDDDDDDDDDDDDDDDDDDDD4); sourceTree = "<group>"; };
 DDDDDDDDDDDDDDDDDDDDDDD4 = {isa = PBXGroup; children = (DDDDDDDDDDDDDDDDDDDDDDD5); name = Products; sourceTree = "<group>"; };
 DDDDDDDDDDDDDDDDDDDDDDD5 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DoCode.app; sourceTree = BUILT_PRODUCTS_DIR; };
-DDDDDDDDDDDDDDDDDDDDDDD6 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (DDDDDDDDDDDDDDDDDDDDDDC8,DDDDDDDDDDDDDDDDDDDDDDC9,DDDDDDDDDDDDDDDDDDDDDDCA,DDDDDDDDDDDDDDDDDDDDDDCB,DDDDDDDDDDDDDDDDDDDDDDCC,DDDDDDDDDDDDDDDDDDDDDDCD,DDDDDDDDDDDDDDDDDDDDDDCE,DDDDDDDDDDDDDDDDDDDDDDCF,DDDDDDDDDDDDDDDDDDDDDDD0,DDDDDDDDDDDDDDDDDDDDDDD1,DDDDDDDDDDDDDDDDDDDDDDD2,DDDDDDDDDDDDDDDDDDDDDDD3,DDDDDDDDDDDDDDDDDDDDDDD4); runOnlyForDeploymentPostprocessing = 0; };
-DDDDDDDDDDDDDDDDDDDDDDD7 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (DDDDDDDDDDDDDDDDDDDDDDD5,DDDDDDDDDDDDDDDDDDDDDDD6); runOnlyForDeploymentPostprocessing = 0; };
+DDDDDDDDDDDDDDDDDDDDDDD6 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (1DDDDDDDDDDDDDDDDDDDDDC8,1DDDDDDDDDDDDDDDDDDDDDC9,1DDDDDDDDDDDDDDDDDDDDDCA,1DDDDDDDDDDDDDDDDDDDDDCB,1DDDDDDDDDDDDDDDDDDDDDCC,1DDDDDDDDDDDDDDDDDDDDDCD,1DDDDDDDDDDDDDDDDDDDDDCE,1DDDDDDDDDDDDDDDDDDDDDCF,1DDDDDDDDDDDDDDDDDDDDDD0,1DDDDDDDDDDDDDDDDDDDDDD1,1DDDDDDDDDDDDDDDDDDDDDD2,1DDDDDDDDDDDDDDDDDDDDDD3,1DDDDDDDDDDDDDDDDDDDDDD4); runOnlyForDeploymentPostprocessing = 0; };
+DDDDDDDDDDDDDDDDDDDDDDD7 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (1DDDDDDDDDDDDDDDDDDDDDD5,1DDDDDDDDDDDDDDDDDDDDDD6); runOnlyForDeploymentPostprocessing = 0; };
 DDDDDDDDDDDDDDDDDDDDDD10 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 DDDDDDDDDDDDDDDDDDDDDDD8 = {isa = XCConfigurationList; buildConfigurations = (DDDDDDDDDDDDDDDDDDDDDDDA,DDDDDDDDDDDDDDDDDDDDDDDB); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 DDDDDDDDDDDDDDDDDDDDDDDA = {isa = XCBuildConfiguration; name = Debug; buildSettings = {

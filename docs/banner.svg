@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="356" viewBox="0 0 1200 356" role="img" aria-labelledby="title">
+<title id="title">Donut · A language and its virtual machine</title>
+<defs>
+  <linearGradient id="night" x2="1" y2=".6"><stop stop-color="#19162f"/><stop offset="1" stop-color="#282146"/></linearGradient>
+  <linearGradient id="icing" x2=".35" y2="1"><stop stop-color="#ff92a8"/><stop offset="1" stop-color="#fb5279"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#c8b4ff" opacity=".17"/></pattern>
+</defs>
+<rect width="1200" height="356" fill="url(#night)" rx="30"/>
+<rect width="1200" height="356" fill="url(#grid)" rx="30"/>
+<g transform="translate(165 170) rotate(-14)">
+  <circle cy="16" r="79" stroke="#ffb26d" stroke-width="68" fill="none"/>
+  <circle r="79" stroke="url(#icing)" stroke-width="68" fill="none"/>
+  <path d="M-66-41l24-20 M5-80l24 9 M74-24l2 24 M60 48L41 68 M-24 77l-19-12 M-79 11l9 20" stroke="#fff2cd" stroke-width="11" stroke-linecap="round"/>
+  <path d="M-40-83l-9-9 M79 27l11 1 M-18 56l-8-1" stroke="#a34570" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g font-family="DejaVu Sans, sans-serif" fill="#fff6ef">
+ <text x="320" y="110" font-size="15" font-weight="bold" fill="#ffb26d" letter-spacing="4">LANGUAGE  /  0.1</text>
+ <text x="312" y="210" font-weight="bold" font-size="102" letter-spacing="-6">Donut</text>
+ <text x="322" y="255" font-size="21" fill="#d6cde9">C compiler  +  DoCode VM</text>
+</g>
+<g transform="translate(702 62)">
+ <rect width="444" height="232" rx="18" fill="#131125" stroke="#524773"/>
+ <circle cx="28" cy="26" r="5" fill="#ff6b8b"/><circle cx="46" cy="26" r="5" fill="#ffb26d"/><circle cx="64" cy="26" r="5" fill="#89e9ce"/>
+ <path d="M0 52H444" stroke="#3c3557"/>
+ <g font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#eeeafa">
+  <text x="28" y="99"><tspan fill="#ff80a0">$ </tspan>donut build hello.do</text>
+  <text x="28" y="138"><tspan fill="#ff80a0">$ </tspan>docode hello.dobc</text>
+  <text x="28" y="185" fill="#89e9ce">Hello</text>
+  <rect x="96" y="165" width="10" height="24" fill="#89e9ce"/>
+ </g>
+</g>
+</svg>

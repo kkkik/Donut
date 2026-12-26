@@ -27,6 +27,7 @@ typedef struct {
 } Context;
 void *alloc_mem(Context *, size_t);
 char *copy_n(Context *, const char *, size_t);
+void restore_arena(Context *, Block *, size_t);
 void clear(Context *);
 _Noreturn void fail(Context *, Pos, const char *, ...);
 typedef enum { END, NAME, KW, INT, FLOAT, STRING, SYMBOL } Kind;

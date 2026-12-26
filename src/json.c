@@ -134,7 +134,6 @@ static V *read_string(Reader *r) {
     }
   }
   r->p++;
-  v->used -= x->len - (q - x->str);
   x->len = (int)(q - x->str);
   return x;
 }
