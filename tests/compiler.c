@@ -8,14 +8,16 @@ int main(void) {
     puts(ctx.error);
     return 1;
   }
-  Bytes b = compile_source(&ctx, s);
+  static Bytes b;
+  b = compile_source(&ctx, s);
   Code *c = decode(&ctx, b);
   assert(c->ins[0].op == O_DEF && c->ins[1].op == O_TEXT &&
          EQ(c->ins[1].text, "Hello"));
   assert(c->ins[c->count - 3].op == O_CALL &&
          EQ(c->ins[c->count - 3].text, "create"));
   if (!setjmp(ctx.abort)) {
-    b.size--; decode(&ctx, b);
+    b.size--;
+    decode(&ctx, b);
     return 1;
   }
   if (!setjmp(ctx.abort)) {
