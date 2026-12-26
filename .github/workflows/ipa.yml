@@ -1,0 +1,29 @@
+name: DoCode IPA
+on:
+  push:
+    tags:
+      - 'ios-v*-unsigned'
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: sh tests/project.sh
+      - run: bash ios/package-ipa.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DoCode-unsigned
+          path: build/DoCode.ipa*
+          if-no-files-found: error
+      - name: Publish unsigned device build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease \
+            --title "DoCode for iOS · $GITHUB_REF_NAME" \
+            --notes "نسخة تجريبية غير موقّعة لأجهزة iPhone وiPad بمعمارية arm64 ونظام iOS 16 فأحدث. يلزم توقيع Apple صالح وملف provisioning مناسب قبل التثبيت. Unsigned device build. Requires signing before installation." \
+            build/DoCode.ipa build/DoCode.ipa.sha256
