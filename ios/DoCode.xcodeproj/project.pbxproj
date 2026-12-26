@@ -1,0 +1,97 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 56; objects = {
+DDDDDDDDDDDDDDDDDDDDDD64 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DoCodeApp.swift"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDC8 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD64; };
+DDDDDDDDDDDDDDDDDDDDDD65 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Editor.swift"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDC9 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD65; };
+DDDDDDDDDDDDDDDDDDDDDD66 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Runner.swift"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDCA = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD66; };
+DDDDDDDDDDDDDDDDDDDDDD67 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/api.c"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDCB = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD67; };
+DDDDDDDDDDDDDDDDDDDDDD68 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/bytecode.c"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDCC = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD68; };
+DDDDDDDDDDDDDDDDDDDDDD69 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/compiler.c"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDCD = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD69; };
+DDDDDDDDDDDDDDDDDDDDDD6A = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/heap.c"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDCE = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6A; };
+DDDDDDDDDDDDDDDDDDDDDD6B = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/http.c"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDCF = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6B; };
+DDDDDDDDDDDDDDDDDDDDDD6C = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/json.c"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDD0 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6C; };
+DDDDDDDDDDDDDDDDDDDDDD6D = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/lexer.c"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDD1 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6D; };
+DDDDDDDDDDDDDDDDDDDDDD6E = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/parser.c"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDD2 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6E; };
+DDDDDDDDDDDDDDDDDDDDDD6F = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/stdlib.c"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDD3 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD6F; };
+DDDDDDDDDDDDDDDDDDDDDD70 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "../src/vm.c"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDD4 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD70; };
+DDDDDDDDDDDDDDDDDDDDDD71 = {isa = PBXFileReference; lastKnownFileType = text; path = "../examples/hello.do"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDD5 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD71; };
+DDDDDDDDDDDDDDDDDDDDDD72 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDD6 = {isa = PBXBuildFile; fileRef = DDDDDDDDDDDDDDDDDDDDDD72; };
+DDDDDDDDDDDDDDDDDDDDDD73 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+
+DDDDDDDDDDDDDDDDDDDDDD74 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "DoCode-Bridging-Header.h"; sourceTree = "<group>"; };
+
+DDDDDDDDDDDDDDDDDDDDDD75 = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "../include/docode.h"; sourceTree = "<group>"; };
+
+DDDDDDDDDDDDDDDDDDDDDDD1 = {isa = PBXProject; buildConfigurationList = DDDDDDDDDDDDDDDDDDDDDDD8; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en, ar, Base); mainGroup = DDDDDDDDDDDDDDDDDDDDDDD3; productRefGroup = DDDDDDDDDDDDDDDDDDDDDDD4; projectDirPath = ""; projectRoot = ""; targets = (DDDDDDDDDDDDDDDDDDDDDDD2); };
+DDDDDDDDDDDDDDDDDDDDDDD2 = {isa = PBXNativeTarget; buildConfigurationList = DDDDDDDDDDDDDDDDDDDDDDD9; buildPhases = (DDDDDDDDDDDDDDDDDDDDDDD6,DDDDDDDDDDDDDDDDDDDDDD10,DDDDDDDDDDDDDDDDDDDDDDD7); buildRules = (); dependencies = (); name = DoCode; productName = DoCode; productReference = DDDDDDDDDDDDDDDDDDDDDDD5; productType = "com.apple.product-type.application"; };
+DDDDDDDDDDDDDDDDDDDDDDD3 = {isa = PBXGroup; children = (DDDDDDDDDDDDDDDDDDDDDD64,DDDDDDDDDDDDDDDDDDDDDD65,DDDDDDDDDDDDDDDDDDDDDD66,DDDDDDDDDDDDDDDDDDDDDD67,DDDDDDDDDDDDDDDDDDDDDD68,DDDDDDDDDDDDDDDDDDDDDD69,DDDDDDDDDDDDDDDDDDDDDD6A,DDDDDDDDDDDDDDDDDDDDDD6B,DDDDDDDDDDDDDDDDDDDDDD6C,DDDDDDDDDDDDDDDDDDDDDD6D,DDDDDDDDDDDDDDDDDDDDDD6E,DDDDDDDDDDDDDDDDDDDDDD6F,DDDDDDDDDDDDDDDDDDDDDD70,DDDDDDDDDDDDDDDDDDDDDD71,DDDDDDDDDDDDDDDDDDDDDD72,DDDDDDDDDDDDDDDDDDDDDD73,DDDDDDDDDDDDDDDDDDDDDD74,DDDDDDDDDDDDDDDDDDDDDD75,DDDDDDDDDDDDDDDDDDDDDDD4); sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDD4 = {isa = PBXGroup; children = (DDDDDDDDDDDDDDDDDDDDDDD5); name = Products; sourceTree = "<group>"; };
+DDDDDDDDDDDDDDDDDDDDDDD5 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DoCode.app; sourceTree = BUILT_PRODUCTS_DIR; };
+DDDDDDDDDDDDDDDDDDDDDDD6 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (DDDDDDDDDDDDDDDDDDDDDDC8,DDDDDDDDDDDDDDDDDDDDDDC9,DDDDDDDDDDDDDDDDDDDDDDCA,DDDDDDDDDDDDDDDDDDDDDDCB,DDDDDDDDDDDDDDDDDDDDDDCC,DDDDDDDDDDDDDDDDDDDDDDCD,DDDDDDDDDDDDDDDDDDDDDDCE,DDDDDDDDDDDDDDDDDDDDDDCF,DDDDDDDDDDDDDDDDDDDDDDD0,DDDDDDDDDDDDDDDDDDDDDDD1,DDDDDDDDDDDDDDDDDDDDDDD2,DDDDDDDDDDDDDDDDDDDDDDD3,DDDDDDDDDDDDDDDDDDDDDDD4); runOnlyForDeploymentPostprocessing = 0; };
+DDDDDDDDDDDDDDDDDDDDDDD7 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (DDDDDDDDDDDDDDDDDDDDDDD5,DDDDDDDDDDDDDDDDDDDDDDD6); runOnlyForDeploymentPostprocessing = 0; };
+DDDDDDDDDDDDDDDDDDDDDD10 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+DDDDDDDDDDDDDDDDDDDDDDD8 = {isa = XCConfigurationList; buildConfigurations = (DDDDDDDDDDDDDDDDDDDDDDDA,DDDDDDDDDDDDDDDDDDDDDDDB); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+DDDDDDDDDDDDDDDDDDDDDDDA = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+SDKROOT = iphoneos;
+CLANG_ENABLE_MODULES = YES;
+CLANG_ENABLE_OBJC_ARC = YES;
+GCC_C_LANGUAGE_STANDARD = c11;
+IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+SWIFT_VERSION = 5.0;
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+GCC_OPTIMIZATION_LEVEL = 0;
+}; };
+DDDDDDDDDDDDDDDDDDDDDDDB = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+SDKROOT = iphoneos;
+CLANG_ENABLE_MODULES = YES;
+CLANG_ENABLE_OBJC_ARC = YES;
+GCC_C_LANGUAGE_STANDARD = c11;
+IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+SWIFT_VERSION = 5.0;
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+GCC_OPTIMIZATION_LEVEL = s;
+}; };
+DDDDDDDDDDDDDDDDDDDDDDD9 = {isa = XCConfigurationList; buildConfigurations = (DDDDDDDDDDDDDDDDDDDDDDDC,DDDDDDDDDDDDDDDDDDDDDDDD); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+DDDDDDDDDDDDDDDDDDDDDDDC = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+MARKETING_VERSION = 0.1.0;
+PRODUCT_BUNDLE_IDENTIFIER = dev.kkkik.DoCode;
+PRODUCT_NAME = "$(TARGET_NAME)";
+TARGETED_DEVICE_FAMILY = "1,2";
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+HEADER_SEARCH_PATHS = "$(SRCROOT)/../include";
+SWIFT_OBJC_BRIDGING_HEADER = "DoCode-Bridging-Header.h";
+GCC_PREPROCESSOR_DEFINITIONS = ("$(inherited)", "DONUT_IOS=1");
+INFOPLIST_FILE = Info.plist;
+}; };
+DDDDDDDDDDDDDDDDDDDDDDDD = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+MARKETING_VERSION = 0.1.0;
+PRODUCT_BUNDLE_IDENTIFIER = dev.kkkik.DoCode;
+PRODUCT_NAME = "$(TARGET_NAME)";
+TARGETED_DEVICE_FAMILY = "1,2";
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+HEADER_SEARCH_PATHS = "$(SRCROOT)/../include";
+SWIFT_OBJC_BRIDGING_HEADER = "DoCode-Bridging-Header.h";
+GCC_PREPROCESSOR_DEFINITIONS = ("$(inherited)", "DONUT_IOS=1");
+INFOPLIST_FILE = Info.plist;
+}; };
+}; rootObject = DDDDDDDDDDDDDDDDDDDDDDD1; }

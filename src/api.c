@@ -47,7 +47,8 @@ int do_execute(DoVM *v, const void *data, size_t size) {
   }
   if (!data)
     error_at(v, "missing bytecode");
-  Code *c = decode(&v->ctx, (Bytes){(unsigned char *)data, size});
+  Bytes bytes = {(unsigned char *)data, size};
+  Code *c = decode(&v->ctx, bytes);
   run_code(v, c);
   return 0;
 }
@@ -69,10 +70,10 @@ static int process(DoVM *v, const char *source, const char *path) {
   if (path) {
     FILE *f = fopen(path, "wb");
     if (!f)
-      fail(c, (Pos){1, 1}, "cannot open output");
+      fail(c, c->pos, "cannot open output");
     size_t n = fwrite(b.data, 1, b.size, f);
     if (fclose(f) || n != b.size)
-      fail(c, (Pos){1, 1}, "write failed");
+      fail(c, c->pos, "write failed");
   } else
     rc = do_execute(v, b.data, b.size);
   clear(c);
