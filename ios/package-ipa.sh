@@ -15,7 +15,7 @@ ditto "$work/DerivedData/Build/Products/Release-iphoneos/DoCode.app" "$app"
 plutil -lint "$app/Info.plist"
 test "$(plutil -extract DTPlatformName raw -o - "$app/Info.plist")" = iphoneos
 test -f "$app/hello.do"
-xcrun lipo -verify_arch arm64 "$app/DoCode"
+xcrun lipo "$app/DoCode" -verify_arch arm64
 xcrun vtool -show-build "$app/DoCode"
 (cd "$work" && /usr/bin/zip -qry DoCode.ipa Payload)
 unzip -tq "$work/DoCode.ipa"

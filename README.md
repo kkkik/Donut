@@ -101,7 +101,7 @@ curl http://127.0.0.1:8787/health
 
 ## DoCode على iOS
 
-[تنزيل DoCode.ipa للأجهزة](https://github.com/kkkik/Donut/releases/download/ios-v0.1.0-unsigned/DoCode.ipa) · نسخة غير موقّعة تتطلب توقيع Apple قبل التثبيت.
+[تنزيل DoCode.ipa للأجهزة](https://github.com/kkkik/Donut/releases/download/ios-v0.1.1-unsigned/DoCode.ipa) · نسخة غير موقّعة تتطلب توقيع Apple قبل التثبيت.
 
 افتح [مشروع Xcode](ios/DoCode.xcodeproj) واختر مخطط DoCode. يوفر التطبيق قائمة ملفات ومحررًا بتلوين الكلمات وزر تشغيل ووحدة تحكم. تدعم الواجهة اتجاه RTL مع إمكانية التبديل إلى الإنجليزية. يبقى اتجاه الشيفرة من اليسار إلى اليمين.
 
